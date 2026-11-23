@@ -7,7 +7,7 @@ FROM --platform=$BUILDPLATFORM python:3.12-slim AS index
 # The dataset: the upstream's weekly data release. Its main branch gets new
 # data only once a month, and Prague's timetables in it run out within two
 # weeks. update-upstream.yml moves this to the latest release every day.
-ARG UPSTREAM_RELEASE=data-2026-11-16
+ARG UPSTREAM_RELEASE=data-2026-11-22
 WORKDIR /build
 COPY src ./src
 RUN python - <<EOF
